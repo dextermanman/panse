@@ -1,6 +1,198 @@
 {
- "updated": "2026-12-01T19:15+09:00",
+ "updated": "2026-12-03T02:04+09:00",
  "complexes": [
+  {
+   "id": "2026000618",
+   "pblanc_no": "2026000618",
+   "kind": "APT",
+   "type_name": "민영",
+   "name": "의왕역 한신더휴(조합원 취소분)",
+   "area": "경기",
+   "city": "의왕시",
+   "address": "경기도 의왕시 삼동 244-1번지 일원",
+   "households": "16",
+   "notice_date": "2026-12-02",
+   "receipt": [
+    "2026-12-14",
+    "2026-12-17"
+   ],
+   "schedule": [
+    [
+     "특별공급",
+     [
+      "2026-12-14",
+      "2026-12-14"
+     ]
+    ],
+    [
+     "1순위 해당지역",
+     [
+      "2026-12-15",
+      "2026-12-15"
+     ]
+    ],
+    [
+     "1순위 기타지역",
+     [
+      "2026-12-16",
+      "2026-12-16"
+     ]
+    ],
+    [
+     "2순위 해당지역",
+     [
+      "2026-12-17",
+      "2026-12-17"
+     ]
+    ],
+    [
+     "2순위 기타지역",
+     [
+      "2026-12-17",
+      "2026-12-17"
+     ]
+    ],
+    [
+     "당첨자 발표",
+     [
+      "2026-12-23",
+      "2026-12-23"
+     ]
+    ],
+    [
+     "계약",
+     [
+      "2027-01-04",
+      "2027-01-06"
+     ]
+    ]
+   ],
+   "winner_date": "2026-12-23",
+   "move_in": "202906",
+   "builder": "한신공영(주)",
+   "developer": "우성4차아파트 및 주변가로주택정비사업조합",
+   "phone": "15660879",
+   "homepage": "https://의왕역한신더휴.kr",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+   "flags": {
+    "투기과열지구": true,
+    "조정대상지역": true,
+    "분양가상한제": false,
+    "정비사업": false,
+    "공공주택지구": false,
+    "대규모택지": false
+   },
+   "models": [
+    {
+     "type": "049.9881",
+     "supply_area": "70.2764",
+     "supply": "1",
+     "special": "2",
+     "top_price": "55700",
+     "special_by": {
+      "신혼부부": "1",
+      "생애최초": "1"
+     }
+    },
+    {
+     "type": "059.9942A",
+     "supply_area": "84.0902",
+     "supply": "2",
+     "special": "2",
+     "top_price": "73500",
+     "special_by": {
+      "신생아": "1",
+      "기관추천": "1"
+     }
+    },
+    {
+     "type": "074.9930",
+     "supply_area": "104.2502",
+     "supply": "2",
+     "special": "1",
+     "top_price": "86200",
+     "special_by": {
+      "노부모부양": "1"
+     }
+    },
+    {
+     "type": "084.9956A",
+     "supply_area": "118.1551",
+     "supply": "5",
+     "special": "1",
+     "top_price": "96200",
+     "special_by": {
+      "다자녀": "1"
+     }
+    }
+   ],
+   "competition": []
+  },
+  {
+   "id": "2026910308",
+   "pblanc_no": "2026910308",
+   "kind": "무순위",
+   "type_name": "무순위",
+   "name": "화성 향남 롯데캐슬 시그니처",
+   "area": "경기",
+   "city": "화성시",
+   "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
+   "households": "37",
+   "notice_date": "2026-12-02",
+   "receipt": [
+    "2026-12-08",
+    "2026-12-08"
+   ],
+   "schedule": [
+    [
+     "청약 접수",
+     [
+      "2026-12-08",
+      "2026-12-08"
+     ]
+    ],
+    [
+     "당첨자 발표",
+     [
+      "2026-12-11",
+      "2026-12-11"
+     ]
+    ],
+    [
+     "계약",
+     [
+      "2026-12-12",
+      "2026-12-12"
+     ]
+    ]
+   ],
+   "winner_date": "2026-12-11",
+   "move_in": "202912",
+   "builder": "",
+   "developer": "신영부동산신탁 주식회사",
+   "phone": "15511542",
+   "homepage": "https://www.hwaseong-lottecastlesignature.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
+   "flags": {
+    "투기과열지구": false,
+    "조정대상지역": false,
+    "분양가상한제": false,
+    "정비사업": false,
+    "공공주택지구": false,
+    "대규모택지": false
+   },
+   "models": [
+    {
+     "type": "084.4447D",
+     "supply_area": "",
+     "supply": "37",
+     "special": "0",
+     "top_price": "53900",
+     "special_by": {}
+    }
+   ],
+   "competition": []
+  },
   {
    "id": "2026000612",
    "pblanc_no": "2026000612",
@@ -1493,6 +1685,264 @@
    "competition": []
   },
   {
+   "id": "2026930049",
+   "pblanc_no": "2026930049",
+   "kind": "무순위",
+   "type_name": "불법행위 재공급",
+   "name": "e편한세상 시흥장현 퍼스트베뉴",
+   "area": "경기",
+   "city": "시흥시",
+   "address": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
+   "households": "1",
+   "notice_date": "2026-12-02",
+   "receipt": [
+    "2026-12-07",
+    "2026-12-07"
+   ],
+   "schedule": [
+    [
+     "특별공급",
+     [
+      "2026-12-07",
+      "2026-12-07"
+     ]
+    ],
+    [
+     "청약 접수",
+     [
+      "2026-12-07",
+      "2026-12-07"
+     ]
+    ],
+    [
+     "당첨자 발표",
+     [
+      "2026-12-10",
+      "2026-12-10"
+     ]
+    ],
+    [
+     "계약",
+     [
+      "2027-01-19",
+      "2027-01-19"
+     ]
+    ]
+   ],
+   "winner_date": "2026-12-10",
+   "move_in": "202703",
+   "builder": "",
+   "developer": "시흥도시공사",
+   "phone": "0313415336",
+   "homepage": "",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
+   "flags": {
+    "투기과열지구": false,
+    "조정대상지역": false,
+    "분양가상한제": false,
+    "정비사업": false,
+    "공공주택지구": false,
+    "대규모택지": false
+   },
+   "models": [
+    {
+     "type": "084.9903C",
+     "supply_area": "109.4487",
+     "supply": "0",
+     "special": "1",
+     "top_price": "45700",
+     "special_by": {}
+    }
+   ],
+   "competition": []
+  },
+  {
+   "id": "2026910313",
+   "pblanc_no": "2026910313",
+   "kind": "무순위",
+   "type_name": "무순위",
+   "name": "아크메르 동탄 99",
+   "area": "경기",
+   "city": "화성특례시",
+   "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
+   "households": "371",
+   "notice_date": "2026-12-02",
+   "receipt": [
+    "2026-12-07",
+    "2026-12-07"
+   ],
+   "schedule": [
+    [
+     "청약 접수",
+     [
+      "2026-12-07",
+      "2026-12-07"
+     ]
+    ],
+    [
+     "당첨자 발표",
+     [
+      "2026-12-10",
+      "2026-12-10"
+     ]
+    ],
+    [
+     "계약",
+     [
+      "2026-12-12",
+      "2026-12-12"
+     ]
+    ]
+   ],
+   "winner_date": "2026-12-10",
+   "move_in": "203201",
+   "builder": "",
+   "developer": "케이비부동산신탁(주)",
+   "phone": "15228111",
+   "homepage": "https://아크메르동탄.kr",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
+   "flags": {
+    "투기과열지구": false,
+    "조정대상지역": false,
+    "분양가상한제": false,
+    "정비사업": false,
+    "공공주택지구": false,
+    "대규모택지": false
+   },
+   "models": [
+    {
+     "type": "084.9916A",
+     "supply_area": "",
+     "supply": "289",
+     "special": "0",
+     "top_price": "171420",
+     "special_by": {}
+    },
+    {
+     "type": "099.9965A",
+     "supply_area": "",
+     "supply": "76",
+     "special": "0",
+     "top_price": "191440",
+     "special_by": {}
+    },
+    {
+     "type": "148.9945E",
+     "supply_area": "",
+     "supply": "1",
+     "special": "0",
+     "top_price": "316460",
+     "special_by": {}
+    },
+    {
+     "type": "158.9937D",
+     "supply_area": "",
+     "supply": "1",
+     "special": "0",
+     "top_price": "337600",
+     "special_by": {}
+    },
+    {
+     "type": "162.9999C",
+     "supply_area": "",
+     "supply": "4",
+     "special": "0",
+     "top_price": "347450",
+     "special_by": {}
+    }
+   ],
+   "competition": []
+  },
+  {
+   "id": "2026910312",
+   "pblanc_no": "2026910312",
+   "kind": "무순위",
+   "type_name": "무순위",
+   "name": "아크메르 동탄 95",
+   "area": "경기",
+   "city": "화성특례시",
+   "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
+   "households": "182",
+   "notice_date": "2026-12-02",
+   "receipt": [
+    "2026-12-07",
+    "2026-12-07"
+   ],
+   "schedule": [
+    [
+     "청약 접수",
+     [
+      "2026-12-07",
+      "2026-12-07"
+     ]
+    ],
+    [
+     "당첨자 발표",
+     [
+      "2026-12-10",
+      "2026-12-10"
+     ]
+    ],
+    [
+     "계약",
+     [
+      "2026-12-12",
+      "2026-12-12"
+     ]
+    ]
+   ],
+   "winner_date": "2026-12-10",
+   "move_in": "203201",
+   "builder": "",
+   "developer": "케이비부동산신탁(주)",
+   "phone": "15228111",
+   "homepage": "https://아크메르동탄.kr",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
+   "flags": {
+    "투기과열지구": false,
+    "조정대상지역": false,
+    "분양가상한제": false,
+    "정비사업": false,
+    "공공주택지구": false,
+    "대규모택지": false
+   },
+   "models": [
+    {
+     "type": "084.9970C",
+     "supply_area": "",
+     "supply": "110",
+     "special": "0",
+     "top_price": "171210",
+     "special_by": {}
+    },
+    {
+     "type": "084.9998F",
+     "supply_area": "",
+     "supply": "68",
+     "special": "0",
+     "top_price": "171530",
+     "special_by": {}
+    },
+    {
+     "type": "184.9968B",
+     "supply_area": "",
+     "supply": "2",
+     "special": "0",
+     "top_price": "391150",
+     "special_by": {}
+    },
+    {
+     "type": "188.9949A",
+     "supply_area": "",
+     "supply": "2",
+     "special": "0",
+     "top_price": "401320",
+     "special_by": {}
+    }
+   ],
+   "competition": []
+  },
+  {
    "id": "2026000589",
    "pblanc_no": "2026000589",
    "kind": "APT",
@@ -2059,7 +2509,104 @@
      }
     }
    ],
-   "competition": []
+   "competition": [
+    {
+     "type": "084.9076A",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "103",
+     "requests": "11",
+     "rate": "(△92)"
+    },
+    {
+     "type": "084.9076A",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "103",
+     "requests": "0",
+     "rate": "(△92)"
+    },
+    {
+     "type": "084.9076A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "103",
+     "requests": "1",
+     "rate": "(△91)"
+    },
+    {
+     "type": "084.9076A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "103",
+     "requests": "0",
+     "rate": "(△91)"
+    },
+    {
+     "type": "084.9589B",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "28",
+     "requests": "0",
+     "rate": "(△28)"
+    },
+    {
+     "type": "084.9589B",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "28",
+     "requests": "1",
+     "rate": "(△27)"
+    },
+    {
+     "type": "084.9589B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "28",
+     "requests": "1",
+     "rate": "(△26)"
+    },
+    {
+     "type": "084.9589B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "28",
+     "requests": "0",
+     "rate": "(△26)"
+    },
+    {
+     "type": "084.9022C",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "48",
+     "requests": "1",
+     "rate": "(△47)"
+    },
+    {
+     "type": "084.9022C",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "48",
+     "requests": "1",
+     "rate": "(△46)"
+    },
+    {
+     "type": "084.9022C",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "48",
+     "requests": "0",
+     "rate": "(△46)"
+    },
+    {
+     "type": "084.9022C",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "48",
+     "requests": "0",
+     "rate": "(△46)"
+    }
+   ]
   },
   {
    "id": "2026000597",
@@ -2204,7 +2751,136 @@
      }
     }
    ],
-   "competition": []
+   "competition": [
+    {
+     "type": "084.9076A",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "328",
+     "requests": "65",
+     "rate": "(△263)"
+    },
+    {
+     "type": "084.9076A",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "328",
+     "requests": "4",
+     "rate": "(△259)"
+    },
+    {
+     "type": "084.9076A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "328",
+     "requests": "5",
+     "rate": "(△254)"
+    },
+    {
+     "type": "084.9076A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "328",
+     "requests": "1",
+     "rate": "(△253)"
+    },
+    {
+     "type": "084.9589B",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "63",
+     "requests": "2",
+     "rate": "(△61)"
+    },
+    {
+     "type": "084.9589B",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "63",
+     "requests": "0",
+     "rate": "(△61)"
+    },
+    {
+     "type": "084.9589B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "63",
+     "requests": "0",
+     "rate": "(△61)"
+    },
+    {
+     "type": "084.9589B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "63",
+     "requests": "0",
+     "rate": "(△61)"
+    },
+    {
+     "type": "084.9022C",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "106",
+     "requests": "2",
+     "rate": "(△104)"
+    },
+    {
+     "type": "084.9022C",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "106",
+     "requests": "0",
+     "rate": "(△104)"
+    },
+    {
+     "type": "084.9022C",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "106",
+     "requests": "1",
+     "rate": "(△103)"
+    },
+    {
+     "type": "084.9022C",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "106",
+     "requests": "0",
+     "rate": "(△103)"
+    },
+    {
+     "type": "084.9295D",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "10",
+     "requests": "0",
+     "rate": "(△10)"
+    },
+    {
+     "type": "084.9295D",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "10",
+     "requests": "0",
+     "rate": "(△10)"
+    },
+    {
+     "type": "084.9295D",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "10",
+     "requests": "0",
+     "rate": "(△10)"
+    },
+    {
+     "type": "084.9295D",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "10",
+     "requests": "0",
+     "rate": "(△10)"
+    }
+   ]
   },
   {
    "id": "2026000596",
@@ -2322,7 +2998,104 @@
      }
     }
    ],
-   "competition": []
+   "competition": [
+    {
+     "type": "104.9069A",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "83",
+     "requests": "33",
+     "rate": "(△50)"
+    },
+    {
+     "type": "104.9069A",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "83",
+     "requests": "1",
+     "rate": "(△49)"
+    },
+    {
+     "type": "104.9069A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "83",
+     "requests": "19",
+     "rate": "(△30)"
+    },
+    {
+     "type": "104.9069A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "83",
+     "requests": "0",
+     "rate": "(△30)"
+    },
+    {
+     "type": "104.9904B",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "18",
+     "requests": "1",
+     "rate": "(△17)"
+    },
+    {
+     "type": "104.9904B",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "18",
+     "requests": "0",
+     "rate": "(△17)"
+    },
+    {
+     "type": "104.9904B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "18",
+     "requests": "0",
+     "rate": "(△17)"
+    },
+    {
+     "type": "104.9904B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "18",
+     "requests": "0",
+     "rate": "(△17)"
+    },
+    {
+     "type": "125.1302A",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "76",
+     "requests": "8",
+     "rate": "(△68)"
+    },
+    {
+     "type": "125.1302A",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "76",
+     "requests": "0",
+     "rate": "(△68)"
+    },
+    {
+     "type": "125.1302A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "76",
+     "requests": "5",
+     "rate": "(△63)"
+    },
+    {
+     "type": "125.1302A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "76",
+     "requests": "1",
+     "rate": "(△62)"
+    }
+   ]
   },
   {
    "id": "2026000591",
@@ -2487,7 +3260,232 @@
      "special_by": {}
     }
    ],
-   "competition": []
+   "competition": [
+    {
+     "type": "059.9906A",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "4",
+     "requests": "2",
+     "rate": "(△2)"
+    },
+    {
+     "type": "059.9906A",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "4",
+     "requests": "7",
+     "rate": "3.50"
+    },
+    {
+     "type": "059.9906A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "4",
+     "requests": "1",
+     "rate": ""
+    },
+    {
+     "type": "059.9906A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "4",
+     "requests": "3",
+     "rate": ""
+    },
+    {
+     "type": "059.2735B",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "9",
+     "requests": "0",
+     "rate": "(△9)"
+    },
+    {
+     "type": "059.2735B",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "9",
+     "requests": "8",
+     "rate": "(△1)"
+    },
+    {
+     "type": "059.2735B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "9",
+     "requests": "0",
+     "rate": "(△1)"
+    },
+    {
+     "type": "059.2735B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "9",
+     "requests": "1",
+     "rate": "1.00"
+    },
+    {
+     "type": "059.2599C",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "2",
+     "requests": "1",
+     "rate": "(△1)"
+    },
+    {
+     "type": "059.2599C",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "2",
+     "requests": "1",
+     "rate": "1.00"
+    },
+    {
+     "type": "059.2599C",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "2",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "059.2599C",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "2",
+     "requests": "1",
+     "rate": ""
+    },
+    {
+     "type": "059.1615D",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "1",
+     "requests": "0",
+     "rate": "(△1)"
+    },
+    {
+     "type": "059.1615D",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "1",
+     "requests": "3",
+     "rate": "3.00"
+    },
+    {
+     "type": "059.1615D",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "1",
+     "requests": "1",
+     "rate": ""
+    },
+    {
+     "type": "059.1615D",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "1",
+     "requests": "2",
+     "rate": ""
+    },
+    {
+     "type": "084.5869A",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "9",
+     "requests": "0",
+     "rate": "(△9)"
+    },
+    {
+     "type": "084.5869A",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "9",
+     "requests": "1",
+     "rate": "(△8)"
+    },
+    {
+     "type": "084.5869A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "9",
+     "requests": "3",
+     "rate": "(△5)"
+    },
+    {
+     "type": "084.5869A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "9",
+     "requests": "6",
+     "rate": "1.20"
+    },
+    {
+     "type": "084.6433B",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "9",
+     "requests": "1",
+     "rate": "(△8)"
+    },
+    {
+     "type": "084.6433B",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "9",
+     "requests": "2",
+     "rate": "(△6)"
+    },
+    {
+     "type": "084.6433B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "9",
+     "requests": "1",
+     "rate": "(△5)"
+    },
+    {
+     "type": "084.6433B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "9",
+     "requests": "3",
+     "rate": "(△2)"
+    },
+    {
+     "type": "084.9848C",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "1",
+     "requests": "1",
+     "rate": "1.00"
+    },
+    {
+     "type": "084.9848C",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "1",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "084.9848C",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "1",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "084.9848C",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "1",
+     "requests": "0",
+     "rate": ""
+    }
+   ]
   },
   {
    "id": "2026000590",
@@ -2654,7 +3652,264 @@
      }
     }
    ],
-   "competition": []
+   "competition": [
+    {
+     "type": "066.8577A",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "1",
+     "requests": "3",
+     "rate": "3.00"
+    },
+    {
+     "type": "066.8577A",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "1",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "066.8577A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "1",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "066.8577A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "1",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "066.8147B",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "1",
+     "requests": "1",
+     "rate": "1.00"
+    },
+    {
+     "type": "066.8147B",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "1",
+     "requests": "2",
+     "rate": ""
+    },
+    {
+     "type": "066.8147B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "1",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "066.8147B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "1",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "084.8557A",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "9",
+     "requests": "0",
+     "rate": "(△9)"
+    },
+    {
+     "type": "084.8557A",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "9",
+     "requests": "2",
+     "rate": "(△7)"
+    },
+    {
+     "type": "084.8557A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "9",
+     "requests": "1",
+     "rate": "(△6)"
+    },
+    {
+     "type": "084.8557A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "9",
+     "requests": "0",
+     "rate": "(△6)"
+    },
+    {
+     "type": "084.8862B",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "1",
+     "requests": "1",
+     "rate": "1.00"
+    },
+    {
+     "type": "084.8862B",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "1",
+     "requests": "1",
+     "rate": ""
+    },
+    {
+     "type": "084.8862B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "1",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "084.8862B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "1",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "084.7406C",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "26",
+     "requests": "6",
+     "rate": "(△20)"
+    },
+    {
+     "type": "084.7406C",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "26",
+     "requests": "1",
+     "rate": "(△19)"
+    },
+    {
+     "type": "084.7406C",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "26",
+     "requests": "2",
+     "rate": "(△17)"
+    },
+    {
+     "type": "084.7406C",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "26",
+     "requests": "0",
+     "rate": "(△17)"
+    },
+    {
+     "type": "084.9311D",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "10",
+     "requests": "2",
+     "rate": "(△8)"
+    },
+    {
+     "type": "084.9311D",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "10",
+     "requests": "1",
+     "rate": "(△7)"
+    },
+    {
+     "type": "084.9311D",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "10",
+     "requests": "0",
+     "rate": "(△7)"
+    },
+    {
+     "type": "084.9311D",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "10",
+     "requests": "0",
+     "rate": "(△7)"
+    },
+    {
+     "type": "110.6731A",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "61",
+     "requests": "0",
+     "rate": "(△61)"
+    },
+    {
+     "type": "110.6731A",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "61",
+     "requests": "2",
+     "rate": "(△59)"
+    },
+    {
+     "type": "110.6731A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "61",
+     "requests": "0",
+     "rate": "(△59)"
+    },
+    {
+     "type": "110.6731A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "61",
+     "requests": "0",
+     "rate": "(△59)"
+    },
+    {
+     "type": "110.8802B",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "11",
+     "requests": "0",
+     "rate": "(△11)"
+    },
+    {
+     "type": "110.8802B",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "11",
+     "requests": "1",
+     "rate": "(△10)"
+    },
+    {
+     "type": "110.8802B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "11",
+     "requests": "0",
+     "rate": "(△10)"
+    },
+    {
+     "type": "110.8802B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "11",
+     "requests": "0",
+     "rate": "(△10)"
+    }
+   ]
   },
   {
    "id": "2026000510",
@@ -2797,7 +4052,136 @@
      }
     }
    ],
-   "competition": []
+   "competition": [
+    {
+     "type": "059.9795A",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "38",
+     "requests": "8",
+     "rate": "(△30)"
+    },
+    {
+     "type": "059.9795A",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "38",
+     "requests": "0",
+     "rate": "(△30)"
+    },
+    {
+     "type": "059.9795A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "38",
+     "requests": "3",
+     "rate": "(△27)"
+    },
+    {
+     "type": "059.9795A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "38",
+     "requests": "0",
+     "rate": "(△27)"
+    },
+    {
+     "type": "059.9795B",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "16",
+     "requests": "2",
+     "rate": "(△14)"
+    },
+    {
+     "type": "059.9795B",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "16",
+     "requests": "0",
+     "rate": "(△14)"
+    },
+    {
+     "type": "059.9795B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "16",
+     "requests": "4",
+     "rate": "(△10)"
+    },
+    {
+     "type": "059.9795B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "16",
+     "requests": "1",
+     "rate": "(△9)"
+    },
+    {
+     "type": "074.9946",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "56",
+     "requests": "1",
+     "rate": "(△55)"
+    },
+    {
+     "type": "074.9946",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "56",
+     "requests": "1",
+     "rate": "(△54)"
+    },
+    {
+     "type": "074.9946",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "56",
+     "requests": "1",
+     "rate": "(△53)"
+    },
+    {
+     "type": "074.9946",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "56",
+     "requests": "1",
+     "rate": "(△52)"
+    },
+    {
+     "type": "084.9796B",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "20",
+     "requests": "6",
+     "rate": "(△14)"
+    },
+    {
+     "type": "084.9796B",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "20",
+     "requests": "2",
+     "rate": "(△12)"
+    },
+    {
+     "type": "084.9796B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "20",
+     "requests": "23",
+     "rate": "1.92"
+    },
+    {
+     "type": "084.9796B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "20",
+     "requests": "22",
+     "rate": ""
+    }
+   ]
   },
   {
    "id": "2026000585",
@@ -2927,7 +4311,104 @@
      }
     }
    ],
-   "competition": []
+   "competition": [
+    {
+     "type": "059.8728",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "7",
+     "requests": "111",
+     "rate": "15.86"
+    },
+    {
+     "type": "059.8728",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "7",
+     "requests": "203",
+     "rate": ""
+    },
+    {
+     "type": "059.8728",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "7",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "059.8728",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "7",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "071.9348",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "21",
+     "requests": "73",
+     "rate": "3.48"
+    },
+    {
+     "type": "071.9348",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "21",
+     "requests": "89",
+     "rate": ""
+    },
+    {
+     "type": "071.9348",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "21",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "071.9348",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "21",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "084.9614",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "13",
+     "requests": "54",
+     "rate": "4.15"
+    },
+    {
+     "type": "084.9614",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "13",
+     "requests": "49",
+     "rate": ""
+    },
+    {
+     "type": "084.9614",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "13",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "084.9614",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "13",
+     "requests": "0",
+     "rate": ""
+    }
+   ]
   },
   {
    "id": "2026000575",
@@ -3074,7 +4555,152 @@
      }
     }
    ],
-   "competition": []
+   "competition": [
+    {
+     "type": "059.9600A",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "57",
+     "requests": "1272",
+     "rate": "74.82"
+    },
+    {
+     "type": "059.9600A",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "57",
+     "requests": "2195",
+     "rate": "167.52"
+    },
+    {
+     "type": "059.9600A",
+     "rank": "1",
+     "reside": "기타경기",
+     "supply": "57",
+     "requests": "1419",
+     "rate": "243.09"
+    },
+    {
+     "type": "059.9600A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "57",
+     "requests": "79",
+     "rate": ""
+    },
+    {
+     "type": "059.9600A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "57",
+     "requests": "181",
+     "rate": ""
+    },
+    {
+     "type": "059.9600A",
+     "rank": "2",
+     "reside": "기타경기",
+     "supply": "57",
+     "requests": "82",
+     "rate": ""
+    },
+    {
+     "type": "059.7100B",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "15",
+     "requests": "275",
+     "rate": "55.00"
+    },
+    {
+     "type": "059.7100B",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "15",
+     "requests": "489",
+     "rate": "159.57"
+    },
+    {
+     "type": "059.7100B",
+     "rank": "1",
+     "reside": "기타경기",
+     "supply": "15",
+     "requests": "361",
+     "rate": "210.33"
+    },
+    {
+     "type": "059.7100B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "15",
+     "requests": "15",
+     "rate": ""
+    },
+    {
+     "type": "059.7100B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "15",
+     "requests": "29",
+     "rate": ""
+    },
+    {
+     "type": "059.7100B",
+     "rank": "2",
+     "reside": "기타경기",
+     "supply": "15",
+     "requests": "11",
+     "rate": ""
+    },
+    {
+     "type": "059.1400C",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "19",
+     "requests": "292",
+     "rate": "48.67"
+    },
+    {
+     "type": "059.1400C",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "19",
+     "requests": "446",
+     "rate": "118.00"
+    },
+    {
+     "type": "059.1400C",
+     "rank": "1",
+     "reside": "기타경기",
+     "supply": "19",
+     "requests": "334",
+     "rate": "155.00"
+    },
+    {
+     "type": "059.1400C",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "19",
+     "requests": "31",
+     "rate": ""
+    },
+    {
+     "type": "059.1400C",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "19",
+     "requests": "45",
+     "rate": ""
+    },
+    {
+     "type": "059.1400C",
+     "rank": "2",
+     "reside": "기타경기",
+     "supply": "19",
+     "requests": "37",
+     "rate": ""
+    }
+   ]
   },
   {
    "id": "2026000521",
@@ -3211,7 +4837,136 @@
      }
     }
    ],
-   "competition": []
+   "competition": [
+    {
+     "type": "084.9800A",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "106",
+     "requests": "2622",
+     "rate": "24.74"
+    },
+    {
+     "type": "084.9800A",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "106",
+     "requests": "210",
+     "rate": ""
+    },
+    {
+     "type": "084.9800A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "106",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "084.9800A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "106",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "084.9800B",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "167",
+     "requests": "386",
+     "rate": "2.31"
+    },
+    {
+     "type": "084.9800B",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "167",
+     "requests": "52",
+     "rate": ""
+    },
+    {
+     "type": "084.9800B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "167",
+     "requests": "112",
+     "rate": ""
+    },
+    {
+     "type": "084.9800B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "167",
+     "requests": "37",
+     "rate": ""
+    },
+    {
+     "type": "102.7700",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "407",
+     "requests": "70",
+     "rate": "(△337)"
+    },
+    {
+     "type": "102.7700",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "407",
+     "requests": "10",
+     "rate": "(△327)"
+    },
+    {
+     "type": "102.7700",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "407",
+     "requests": "21",
+     "rate": "(△306)"
+    },
+    {
+     "type": "102.7700",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "407",
+     "requests": "7",
+     "rate": "(△299)"
+    },
+    {
+     "type": "118.7400",
+     "rank": "1",
+     "reside": "해당지역",
+     "supply": "191",
+     "requests": "1254",
+     "rate": "6.57"
+    },
+    {
+     "type": "118.7400",
+     "rank": "1",
+     "reside": "기타지역",
+     "supply": "191",
+     "requests": "119",
+     "rate": ""
+    },
+    {
+     "type": "118.7400",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "191",
+     "requests": "0",
+     "rate": ""
+    },
+    {
+     "type": "118.7400",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "191",
+     "requests": "0",
+     "rate": ""
+    }
+   ]
   },
   {
    "id": "2026910294",
