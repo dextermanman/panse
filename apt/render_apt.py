@@ -425,6 +425,7 @@ $CARDS
   <p class="empty" id="empty" hidden>$EMPTY</p>
 
   <p class="foot">출처: 한국부동산원 청약홈 분양정보(공공데이터포털). 자동 정리된 정보이므로 실제 청약 전 반드시 모집공고문을 확인하세요.</p>
+<!--SITE_CONTACT-->
 </main>
 <script>
 (function(){
@@ -540,6 +541,9 @@ def build(src=HERE / "apt.json", out=ROOT / "public" / "apt" / "index.html"):
     )
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
+    import sys as _sys; _sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    from contact_block import add_contact  # 2026-12-07 하단 문의
+    page = add_contact(page)
     out.write_text(page, encoding="utf-8")
     print(f"청약 페이지: {out} ({len(cs)}개 단지, 접수중 {count['접수중']} · 예정 {count['접수예정']})")
 

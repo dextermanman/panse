@@ -645,6 +645,8 @@ $STOCKS_OVERSEAS
 
 $DETAILS
 
+  <!--SITE_CONTACT-->
+
   <footer>
     <span class="foot-brand">세상돌아가는 판세</span>
     <span class="foot-meta">
@@ -1444,6 +1446,8 @@ def build():
         GEN_TS=int(now.timestamp()),
     )
     path = HERE / "dashboard.html"
+    from contact_block import add_contact  # 2026-12-07 하단 문의
+    out = add_contact(out)
     path.write_text(out, encoding="utf-8")
     print(f"렌더 완료: 브리핑 {len(brief_picks)} · 속보 {len(picks)} · 메뉴판 {len(topics)} · 전체흐름 {len(rest)} · 총 {len(flat)} (중복 0)")
     return path
