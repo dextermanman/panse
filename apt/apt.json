@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:44+09:00",
+ "updated": "2026-12-11T02:22+09:00",
  "complexes": [
   {
    "id": "2026000621",
@@ -281,6 +281,225 @@
       "기관추천": "7",
       "기타": "1"
      }
+    }
+   ],
+   "competition": []
+  },
+  {
+   "id": "2026910319",
+   "pblanc_no": "2026910319",
+   "kind": "무순위",
+   "type_name": "무순위",
+   "name": "남춘천 센트레빌",
+   "area": "강원",
+   "city": "춘천시",
+   "address": "강원특별자치도 춘천시 효자동 681-12 일원",
+   "households": "119",
+   "notice_date": "2026-12-10",
+   "receipt": [
+    "2026-12-15",
+    "2026-12-15"
+   ],
+   "schedule": [
+    [
+     "청약 접수",
+     [
+      "2026-12-15",
+      "2026-12-15"
+     ]
+    ],
+    [
+     "당첨자 발표",
+     [
+      "2026-12-18",
+      "2026-12-18"
+     ]
+    ],
+    [
+     "계약",
+     [
+      "2026-12-24",
+      "2026-12-24"
+     ]
+    ]
+   ],
+   "winner_date": "2026-12-18",
+   "move_in": "203010",
+   "builder": "",
+   "developer": "(주)케이티에스테이트",
+   "phone": "0332533000",
+   "homepage": "https://www.남춘천센트레빌.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910319&pblancNo=2026910319",
+   "flags": {
+    "투기과열지구": false,
+    "조정대상지역": false,
+    "분양가상한제": false,
+    "정비사업": false,
+    "공공주택지구": false,
+    "대규모택지": false
+   },
+   "models": [
+    {
+     "type": "059.9960A",
+     "supply_area": "",
+     "supply": "27",
+     "special": "0",
+     "top_price": "46513",
+     "special_by": {}
+    },
+    {
+     "type": "084.9888A",
+     "supply_area": "",
+     "supply": "64",
+     "special": "0",
+     "top_price": "62486",
+     "special_by": {}
+    },
+    {
+     "type": "084.9928E",
+     "supply_area": "",
+     "supply": "28",
+     "special": "0",
+     "top_price": "63043",
+     "special_by": {}
+    }
+   ],
+   "competition": []
+  },
+  {
+   "id": "2026910316",
+   "pblanc_no": "2026910316",
+   "kind": "무순위",
+   "type_name": "무순위",
+   "name": "연산 센텀 월드메르디앙",
+   "area": "부산",
+   "city": "연제구",
+   "address": "부산광역시 연제구 연산동 418-8(외1필지)",
+   "households": "10",
+   "notice_date": "2026-12-10",
+   "receipt": [
+    "2026-12-15",
+    "2026-12-15"
+   ],
+   "schedule": [
+    [
+     "청약 접수",
+     [
+      "2026-12-15",
+      "2026-12-15"
+     ]
+    ],
+    [
+     "당첨자 발표",
+     [
+      "2026-12-18",
+      "2026-12-18"
+     ]
+    ],
+    [
+     "계약",
+     [
+      "2026-12-22",
+      "2026-12-22"
+     ]
+    ]
+   ],
+   "winner_date": "2026-12-18",
+   "move_in": "202904",
+   "builder": "",
+   "developer": "연산동태광맨션가로주택정비사업조합",
+   "phone": "0517580900",
+   "homepage": "https://www.연산센텀월드메르디앙.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316",
+   "flags": {
+    "투기과열지구": false,
+    "조정대상지역": false,
+    "분양가상한제": false,
+    "정비사업": false,
+    "공공주택지구": false,
+    "대규모택지": false
+   },
+   "models": [
+    {
+     "type": "059.6263",
+     "supply_area": "",
+     "supply": "10",
+     "special": "0",
+     "top_price": "42316",
+     "special_by": {}
+    }
+   ],
+   "competition": []
+  },
+  {
+   "id": "2026910314",
+   "pblanc_no": "2026910314",
+   "kind": "무순위",
+   "type_name": "무순위",
+   "name": "천왕역 모아엘가 트레뷰(12차)",
+   "area": "서울",
+   "city": "구로구",
+   "address": "서울특별시 구로구 오리로 1165",
+   "households": "18",
+   "notice_date": "2026-12-10",
+   "receipt": [
+    "2026-12-15",
+    "2026-12-15"
+   ],
+   "schedule": [
+    [
+     "청약 접수",
+     [
+      "2026-12-15",
+      "2026-12-15"
+     ]
+    ],
+    [
+     "당첨자 발표",
+     [
+      "2026-12-18",
+      "2026-12-18"
+     ]
+    ],
+    [
+     "계약",
+     [
+      "2026-12-21",
+      "2026-12-21"
+     ]
+    ]
+   ],
+   "winner_date": "2026-12-18",
+   "move_in": "202703",
+   "builder": "",
+   "developer": "주식회사 이레에이치앤씨",
+   "phone": "0269511232",
+   "homepage": "https://천왕역모아엘가트레뷰.net",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
+   "flags": {
+    "투기과열지구": false,
+    "조정대상지역": false,
+    "분양가상한제": false,
+    "정비사업": false,
+    "공공주택지구": false,
+    "대규모택지": false
+   },
+   "models": [
+    {
+     "type": "084.5396A",
+     "supply_area": "",
+     "supply": "12",
+     "special": "0",
+     "top_price": "107600",
+     "special_by": {}
+    },
+    {
+     "type": "084.8949B",
+     "supply_area": "",
+     "supply": "6",
+     "special": "0",
+     "top_price": "108600",
+     "special_by": {}
     }
    ],
    "competition": []
@@ -1446,6 +1665,22 @@
      "rate": "(△57)"
     },
     {
+     "type": "059.9390A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "147",
+     "requests": "6",
+     "rate": "(△51)"
+    },
+    {
+     "type": "059.9390A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "147",
+     "requests": "29",
+     "rate": "(△22)"
+    },
+    {
      "type": "059.8977B",
      "rank": "1",
      "reside": "해당지역",
@@ -1460,6 +1695,22 @@
      "supply": "100",
      "requests": "23",
      "rate": "(△70)"
+    },
+    {
+     "type": "059.8977B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "100",
+     "requests": "6",
+     "rate": "(△64)"
+    },
+    {
+     "type": "059.8977B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "100",
+     "requests": "8",
+     "rate": "(△56)"
     },
     {
      "type": "071.8211B",
@@ -1478,6 +1729,22 @@
      "rate": "(△83)"
     },
     {
+     "type": "071.8211B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "111",
+     "requests": "1",
+     "rate": "(△82)"
+    },
+    {
+     "type": "071.8211B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "111",
+     "requests": "5",
+     "rate": "(△77)"
+    },
+    {
      "type": "084.7577A",
      "rank": "1",
      "reside": "해당지역",
@@ -1492,6 +1759,22 @@
      "supply": "104",
      "requests": "61",
      "rate": "(△27)"
+    },
+    {
+     "type": "084.7577A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "104",
+     "requests": "5",
+     "rate": "(△22)"
+    },
+    {
+     "type": "084.7577A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "104",
+     "requests": "31",
+     "rate": "1.41"
     }
    ]
   },
@@ -18383,232 +18666,6 @@
      "supply": "12",
      "special": "0",
      "top_price": "292000",
-     "special_by": {}
-    }
-   ],
-   "competition": []
-  },
-  {
-   "id": "2026930042",
-   "pblanc_no": "2026930042",
-   "kind": "무순위",
-   "type_name": "불법행위 재공급",
-   "name": "파주 운정신도시 우미 린 더 센텀",
-   "area": "경기",
-   "city": "파주시",
-   "address": "경기도 파주시 물향기1로 45(동패동) 운정중앙역 우미 린 더 센텀",
-   "households": "1",
-   "notice_date": "2026-10-26",
-   "receipt": [
-    "2026-11-02",
-    "2026-11-02"
-   ],
-   "schedule": [
-    [
-     "특별공급",
-     [
-      "2026-11-02",
-      "2026-11-02"
-     ]
-    ],
-    [
-     "청약 접수",
-     [
-      "2026-11-02",
-      "2026-11-02"
-     ]
-    ],
-    [
-     "당첨자 발표",
-     [
-      "2026-11-05",
-      "2026-11-05"
-     ]
-    ],
-    [
-     "계약",
-     [
-      "2026-11-13",
-      "2026-11-13"
-     ]
-    ]
-   ],
-   "winner_date": "2026-11-05",
-   "move_in": "202701",
-   "builder": "",
-   "developer": "(주)명일건설",
-   "phone": "0319434400",
-   "homepage": "https://www.lynn.co.kr",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930042&pblancNo=2026930042",
-   "flags": {
-    "투기과열지구": false,
-    "조정대상지역": false,
-    "분양가상한제": false,
-    "정비사업": false,
-    "공공주택지구": false,
-    "대규모택지": false
-   },
-   "models": [
-    {
-     "type": "084.9891A",
-     "supply_area": "113.6235",
-     "supply": "0",
-     "special": "1",
-     "top_price": "54250",
-     "special_by": {}
-    }
-   ],
-   "competition": []
-  },
-  {
-   "id": "2026910269",
-   "pblanc_no": "2026910269",
-   "kind": "무순위",
-   "type_name": "무순위",
-   "name": "화서역 호수공원 아너스빌",
-   "area": "경기",
-   "city": "수원시",
-   "address": "경기도 수원시 권선구 서둔동 212-1번지 일원",
-   "households": "169",
-   "notice_date": "2026-10-26",
-   "receipt": [
-    "2026-11-02",
-    "2026-11-02"
-   ],
-   "schedule": [
-    [
-     "청약 접수",
-     [
-      "2026-11-02",
-      "2026-11-02"
-     ]
-    ],
-    [
-     "당첨자 발표",
-     [
-      "2026-11-06",
-      "2026-11-06"
-     ]
-    ],
-    [
-     "계약",
-     [
-      "2026-11-13",
-      "2026-11-13"
-     ]
-    ]
-   ],
-   "winner_date": "2026-11-06",
-   "move_in": "202910",
-   "builder": "",
-   "developer": "삼환기업(주)",
-   "phone": "15511480",
-   "homepage": "https://www.화서역아너스빌.com",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910269&pblancNo=2026910269",
-   "flags": {
-    "투기과열지구": false,
-    "조정대상지역": false,
-    "분양가상한제": false,
-    "정비사업": false,
-    "공공주택지구": false,
-    "대규모택지": false
-   },
-   "models": [
-    {
-     "type": "084.7459A",
-     "supply_area": "",
-     "supply": "26",
-     "special": "0",
-     "top_price": "89800",
-     "special_by": {}
-    },
-    {
-     "type": "084.8508B",
-     "supply_area": "",
-     "supply": "76",
-     "special": "0",
-     "top_price": "89300",
-     "special_by": {}
-    },
-    {
-     "type": "084.9663D",
-     "supply_area": "",
-     "supply": "67",
-     "special": "0",
-     "top_price": "89300",
-     "special_by": {}
-    }
-   ],
-   "competition": []
-  },
-  {
-   "id": "2026910257",
-   "pblanc_no": "2026910257",
-   "kind": "무순위",
-   "type_name": "무순위",
-   "name": "파주 운정신도시 우미 린 더 센텀",
-   "area": "경기",
-   "city": "파주시",
-   "address": "경기도 파주시 물향기1로 45(동패동) 운정중앙역 우미 린 더 센텀",
-   "households": "2",
-   "notice_date": "2026-10-26",
-   "receipt": [
-    "2026-11-02",
-    "2026-11-02"
-   ],
-   "schedule": [
-    [
-     "청약 접수",
-     [
-      "2026-11-02",
-      "2026-11-02"
-     ]
-    ],
-    [
-     "당첨자 발표",
-     [
-      "2026-11-05",
-      "2026-11-05"
-     ]
-    ],
-    [
-     "계약",
-     [
-      "2026-11-13",
-      "2026-11-13"
-     ]
-    ]
-   ],
-   "winner_date": "2026-11-05",
-   "move_in": "202701",
-   "builder": "",
-   "developer": "(주)명일건설",
-   "phone": "0319434400",
-   "homepage": "https://www.lynn.co.kr",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910257&pblancNo=2026910257",
-   "flags": {
-    "투기과열지구": false,
-    "조정대상지역": false,
-    "분양가상한제": false,
-    "정비사업": false,
-    "공공주택지구": false,
-    "대규모택지": false
-   },
-   "models": [
-    {
-     "type": "084.9891A",
-     "supply_area": "",
-     "supply": "1",
-     "special": "0",
-     "top_price": "54250",
-     "special_by": {}
-    },
-    {
-     "type": "084.9867B",
-     "supply_area": "",
-     "supply": "1",
-     "special": "0",
-     "top_price": "53450",
      "special_by": {}
     }
    ],
