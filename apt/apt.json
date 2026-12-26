@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:36+09:00",
+ "updated": "2026-12-26T10:52+09:00",
  "complexes": [
   {
    "id": "2026000534",
@@ -18668,103 +18668,6 @@
      "supply": "1",
      "special": "0",
      "top_price": "68270",
-     "special_by": {}
-    }
-   ],
-   "competition": []
-  },
-  {
-   "id": "2026910284",
-   "pblanc_no": "2026910284",
-   "kind": "무순위",
-   "type_name": "무순위",
-   "name": "중동역 다채로움 더원",
-   "area": "경기",
-   "city": "부천시",
-   "address": "경기도 부천시 소사구 송내동 365-1번지 일원",
-   "households": "23",
-   "notice_date": "2026-11-10",
-   "receipt": [
-    "2026-11-16",
-    "2026-11-16"
-   ],
-   "schedule": [
-    [
-     "청약 접수",
-     [
-      "2026-11-16",
-      "2026-11-16"
-     ]
-    ],
-    [
-     "당첨자 발표",
-     [
-      "2026-11-19",
-      "2026-11-19"
-     ]
-    ],
-    [
-     "계약",
-     [
-      "2026-11-24",
-      "2026-11-24"
-     ]
-    ]
-   ],
-   "winner_date": "2026-11-19",
-   "move_in": "202808",
-   "builder": "",
-   "developer": "송내동 성우아파트 소규모재건축정비사업조합",
-   "phone": "0326132355",
-   "homepage": "http://중동역다채로움더원.com",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910284&pblancNo=2026910284",
-   "flags": {
-    "투기과열지구": false,
-    "조정대상지역": false,
-    "분양가상한제": false,
-    "정비사업": false,
-    "공공주택지구": false,
-    "대규모택지": false
-   },
-   "models": [
-    {
-     "type": "054.8244",
-     "supply_area": "",
-     "supply": "7",
-     "special": "0",
-     "top_price": "54900",
-     "special_by": {}
-    },
-    {
-     "type": "059.9935B",
-     "supply_area": "",
-     "supply": "2",
-     "special": "0",
-     "top_price": "59200",
-     "special_by": {}
-    },
-    {
-     "type": "060.7403",
-     "supply_area": "",
-     "supply": "5",
-     "special": "0",
-     "top_price": "61200",
-     "special_by": {}
-    },
-    {
-     "type": "084.9888A",
-     "supply_area": "",
-     "supply": "2",
-     "special": "0",
-     "top_price": "75300",
-     "special_by": {}
-    },
-    {
-     "type": "084.9933B",
-     "supply_area": "",
-     "supply": "7",
-     "special": "0",
-     "top_price": "79300",
      "special_by": {}
     }
    ],
