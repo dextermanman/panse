@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:55+09:00",
+ "updated": "2027-01-01T11:14+09:00",
  "complexes": [
   {
    "id": "2026000656",
@@ -3470,6 +3470,22 @@
      "rate": "(△239)"
     },
     {
+     "type": "084.9800A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "324",
+     "requests": "23",
+     "rate": "(△216)"
+    },
+    {
+     "type": "084.9800A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "324",
+     "requests": "4",
+     "rate": "(△212)"
+    },
+    {
      "type": "084.8100B",
      "rank": "1",
      "reside": "해당지역",
@@ -3484,6 +3500,22 @@
      "supply": "40",
      "requests": "1",
      "rate": "(△36)"
+    },
+    {
+     "type": "084.8100B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "40",
+     "requests": "1",
+     "rate": "(△35)"
+    },
+    {
+     "type": "084.8100B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "40",
+     "requests": "0",
+     "rate": "(△35)"
     },
     {
      "type": "084.9700C",
@@ -3502,6 +3534,22 @@
      "rate": "(△33)"
     },
     {
+     "type": "084.9700C",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "41",
+     "requests": "3",
+     "rate": "(△30)"
+    },
+    {
+     "type": "084.9700C",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "41",
+     "requests": "1",
+     "rate": "(△29)"
+    },
+    {
      "type": "096.9000A",
      "rank": "1",
      "reside": "해당지역",
@@ -3518,6 +3566,22 @@
      "rate": "(△59)"
     },
     {
+     "type": "096.9000A",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "82",
+     "requests": "9",
+     "rate": "(△50)"
+    },
+    {
+     "type": "096.9000A",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "82",
+     "requests": "3",
+     "rate": "(△47)"
+    },
+    {
      "type": "096.8700B",
      "rank": "1",
      "reside": "해당지역",
@@ -3532,6 +3596,22 @@
      "supply": "84",
      "requests": "1",
      "rate": "(△80)"
+    },
+    {
+     "type": "096.8700B",
+     "rank": "2",
+     "reside": "해당지역",
+     "supply": "84",
+     "requests": "3",
+     "rate": "(△77)"
+    },
+    {
+     "type": "096.8700B",
+     "rank": "2",
+     "reside": "기타지역",
+     "supply": "84",
+     "requests": "1",
+     "rate": "(△76)"
     }
    ]
   },
@@ -17508,103 +17588,6 @@
      "supply": "0",
      "special": "1",
      "top_price": "185607",
-     "special_by": {}
-    }
-   ],
-   "competition": []
-  },
-  {
-   "id": "2026910296",
-   "pblanc_no": "2026910296",
-   "kind": "무순위",
-   "type_name": "무순위",
-   "name": "힐스테이트 거제시그니처(1회차)",
-   "area": "경남",
-   "city": "거제시",
-   "address": "경상남도 거제시 옥포동 1670번지 일원",
-   "households": "129",
-   "notice_date": "2026-11-16",
-   "receipt": [
-    "2026-11-23",
-    "2026-11-23"
-   ],
-   "schedule": [
-    [
-     "청약 접수",
-     [
-      "2026-11-23",
-      "2026-11-23"
-     ]
-    ],
-    [
-     "당첨자 발표",
-     [
-      "2026-11-26",
-      "2026-11-26"
-     ]
-    ],
-    [
-     "계약",
-     [
-      "2026-12-02",
-      "2026-12-02"
-     ]
-    ]
-   ],
-   "winner_date": "2026-11-26",
-   "move_in": "203008",
-   "builder": "",
-   "developer": "(주)옥포드림파크피에프브이",
-   "phone": "18111100",
-   "homepage": "https://www.힐스테이트거제시그니처.com",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910296&pblancNo=2026910296",
-   "flags": {
-    "투기과열지구": false,
-    "조정대상지역": false,
-    "분양가상한제": false,
-    "정비사업": false,
-    "공공주택지구": false,
-    "대규모택지": false
-   },
-   "models": [
-    {
-     "type": "084.9469B",
-     "supply_area": "",
-     "supply": "97",
-     "special": "0",
-     "top_price": "58660",
-     "special_by": {}
-    },
-    {
-     "type": "112.9922A",
-     "supply_area": "",
-     "supply": "17",
-     "special": "0",
-     "top_price": "79750",
-     "special_by": {}
-    },
-    {
-     "type": "132.9820A",
-     "supply_area": "",
-     "supply": "13",
-     "special": "0",
-     "top_price": "93870",
-     "special_by": {}
-    },
-    {
-     "type": "138.9652P",
-     "supply_area": "",
-     "supply": "1",
-     "special": "0",
-     "top_price": "138820",
-     "special_by": {}
-    },
-    {
-     "type": "165.9676P",
-     "supply_area": "",
-     "supply": "1",
-     "special": "0",
-     "top_price": "165950",
      "special_by": {}
     }
    ],
