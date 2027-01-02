@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:19+09:00",
+ "updated": "2027-01-02T11:17+09:00",
  "complexes": [
   {
    "id": "2026000656",
@@ -17493,101 +17493,6 @@
      "supply": "2",
      "special": "0",
      "top_price": "62340",
-     "special_by": {}
-    }
-   ],
-   "competition": []
-  },
-  {
-   "id": "2026930045",
-   "pblanc_no": "2026930045",
-   "kind": "무순위",
-   "type_name": "불법행위 재공급",
-   "name": "잠실 래미안아이파크",
-   "area": "서울",
-   "city": "송파구",
-   "address": "서울특별시 송파구 신천동 20-4번지 일대(잠실진주주택재건축정비사업)",
-   "households": "3",
-   "notice_date": "2026-11-17",
-   "receipt": [
-    "2026-11-23",
-    "2026-11-24"
-   ],
-   "schedule": [
-    [
-     "특별공급",
-     [
-      "2026-11-23",
-      "2026-11-23"
-     ]
-    ],
-    [
-     "일반공급 접수",
-     [
-      "2026-11-24",
-      "2026-11-24"
-     ]
-    ],
-    [
-     "청약 접수",
-     [
-      "2026-11-23",
-      "2026-11-24"
-     ]
-    ],
-    [
-     "당첨자 발표",
-     [
-      "2026-11-27",
-      "2026-11-27"
-     ]
-    ],
-    [
-     "계약",
-     [
-      "2026-12-04",
-      "2026-12-04"
-     ]
-    ]
-   ],
-   "winner_date": "2026-11-27",
-   "move_in": "202701",
-   "builder": "",
-   "developer": "잠실진주아파트주택재건축정비사업조합",
-   "phone": "0264167795",
-   "homepage": "https://www.raemian.co.kr/sales/s/jamsiljinju",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930045&pblancNo=2026930045",
-   "flags": {
-    "투기과열지구": false,
-    "조정대상지역": false,
-    "분양가상한제": false,
-    "정비사업": false,
-    "공공주택지구": false,
-    "대규모택지": false
-   },
-   "models": [
-    {
-     "type": "043.7300",
-     "supply_area": "68.9800",
-     "supply": "1",
-     "special": "0",
-     "top_price": "110548",
-     "special_by": {}
-    },
-    {
-     "type": "059.4700A",
-     "supply_area": "88.1700",
-     "supply": "1",
-     "special": "0",
-     "top_price": "157939",
-     "special_by": {}
-    },
-    {
-     "type": "084.9600D",
-     "supply_area": "113.3700",
-     "supply": "0",
-     "special": "1",
-     "top_price": "185607",
      "special_by": {}
     }
    ],
